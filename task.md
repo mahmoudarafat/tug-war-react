@@ -1,0 +1,7 @@
+- [ ] Copy generated background image to `src/assets/`
+- [ ] Create `src/components/Numpad.tsx`
+- [ ] Create `src/components/TeamStation.tsx`
+- [ ] Create `src/components/Arena.tsx`
+- [ ] Refactor `src/App.tsx` to use the new components
+- [ ] Update `src/index.css` for any necessary base styles
+- [ ] Run application locally to verify the layout and functionality
