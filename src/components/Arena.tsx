@@ -14,14 +14,14 @@ const Arena: React.FC = () => {
        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/60 to-transparent"></div>
        <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-transparent to-transparent"></div>
 
-
-       {/* Center Indicator Line */}
-       <div className="absolute bottom-[10%] w-full flex justify-center z-10">
-         <div className="flex flex-col items-center">
-           <span className="text-white/50 text-xs sm:text-sm font-bold uppercase tracking-widest mb-2 bg-black/60 px-4 py-1.5 rounded-full backdrop-blur-sm border border-white/10">Current Rope Position</span>
-           <div className="w-1 h-12 sm:h-20 bg-white/30 rounded-full blur-[1px]"></div>
-         </div>
+       {/* Central Nexus Glow */}
+       <div className="absolute inset-0 flex items-center justify-center">
+         <div className="w-[500px] h-[500px] bg-cyan-500/5 rounded-full blur-[100px] animate-pulse"></div>
+         <div className="w-[300px] h-[300px] bg-purple-500/5 rounded-full blur-[80px] animate-pulse delay-700"></div>
        </div>
+
+       {/* Ambient Particles / Dust */}
+       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:32px_32px]"></div>
     </div>
   );
 };
